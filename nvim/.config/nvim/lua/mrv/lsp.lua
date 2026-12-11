@@ -86,6 +86,8 @@ vim.cmd [[
 -- See :h vim.diagnostic.jump()
 vim.keymap.set("n", "]d", function() vim.diagnostic.jump({ count = 1, float = true }) end)
 vim.keymap.set("n", "[d", function() vim.diagnostic.jump({ count = -1, float = true }) end)
+-- Toggle diagnostics on/off (all buffers)
+vim.keymap.set("n", "grD", function() vim.diagnostic.enable(not vim.diagnostic.is_enabled()) end)
 
 -- See `:h lsp-buf`
 vim.keymap.set("n", "grd", vim.lsp.buf.definition)
