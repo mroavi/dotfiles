@@ -104,7 +104,7 @@
 
 # Same command as above
 "flameshot gui --raw | xclip -sel clip -t image/png"
-  Mod4 + p
+  Mod4 + Shift + s
 
 # Take screenshot of activewindow
 "flameshot-region activewindow"
